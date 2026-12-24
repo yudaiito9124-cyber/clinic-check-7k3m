@@ -67,7 +67,7 @@ h3{font-size:22px;color:var(--o);margin:40px 0 10px}
 
 #reserve{background:var(--o);color:#fff}#reserve h2{color:#fff}
 .res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px 48px;align-items:start}
-.res .btn{width:100%}.res .todo{margin-top:20px}
+.res .btn{width:100%}.res .soon{margin-top:20px;background:var(--c);color:var(--b);border-radius:10px;padding:16px 20px;font-weight:700}.res .soon b{color:var(--o)}
 .bring{background:#fff;color:var(--b);border-radius:10px;padding:26px 28px}
 .bring h3{margin:0 0 6px}
 .bring li{padding:14px 0;border-top:1px solid var(--l);line-height:1.6}.bring li b{display:block;font-size:19px}
@@ -150,17 +150,16 @@ footer .site{margin-top:20px;font-size:15px}
 </head>
 <body>
 
-<div class="draft" role="note"><p class="w">たたき台です。黄色い点線の枠は、公開前に決める項目です。</p></div>
+<div class="draft" role="note"><p class="w">たたき台です。内容は確認中です。</p></div>
 <header><div class="w">
   <strong><i>年末年始</i> <i>オンライン診療</i></strong>
-  <nav aria-label="ページ内の案内"><a class="clinic-only" href="#who">対象となる方</a><a class="clinic-only" href="#reserve">予約・持ち物</a><a class="clinic-only" href="#access">会場・駐車場</a><a class="clinic-only" href="#flow">当日の流れ</a><a href="#contact">お問い合わせ</a><a href="./index.html">AUTELMトップ</a></nav>
+  <nav aria-label="ページ内の案内"><a class="clinic-only" href="#who">対象となる方</a><a class="clinic-only" href="#reserve">予約・持ち物</a><a class="clinic-only" href="#access">会場・駐車場</a><a class="clinic-only" href="#flow">当日の流れ</a><a class="clinic-only" href="#contact">お問い合わせ</a><a href="./index.html">AUTELMトップ</a></nav>
 </div></header>
 
 <main>
 <section class="clinic-after fin"><div class="w">
   <h1><i>年末年始オンライン診療の</i><i>受付は終了しました</i></h1>
   <p>2026年12月31日（木）～2027年1月3日（日）に、イオンモール秋田 駐車場で行った診療は終了しました。</p>
-  <p>診療を受けた方のご相談は、下の<a href="#contact">お問い合わせ</a>をご覧ください。</p>
 </div></section>
 <div class="hero clinic-only"><div class="w">
   <p class="tag"><i>医療MaaS（移動診療車）で</i><i>行うオンライン診療</i></p>
@@ -197,8 +196,8 @@ footer .site{margin-top:20px;font-size:15px}
   <div>
     <h2><i>Web予約を</i><i>お願いします</i></h2>
     <p>診療を受けるには、事前の予約が必要です。</p>
-    <!-- ▼予約フォームが決まったら、下の1行を消し、次の行のコメントを外してURLを入れる -->
-    <p class="todo">予約フォームのURL（要決定）</p>
+    <!-- ▼予約フォームを公開するとき（12月30日夕方の予定）は、下の1行を消し、次の行のコメントを外してURLを入れる -->
+    <p class="soon">予約フォームは、<b>12月30日夕方</b>に公開予定です。</p>
     <!-- <a class="btn" style="margin-top:20px" href="https://ここにURL" target="_blank" rel="noopener">予約フォームを開く</a> -->
     <!-- ▲受付終了後は、この部分を <p>受付は終了しました。</p> に差し替える -->
   </div>
@@ -295,12 +294,12 @@ footer .site{margin-top:20px;font-size:15px}
   </ul>
 </div></section>
 
-<section id="contact"><div class="w">
+<section id="contact" class="clinic-only"><div class="w">
   <h2>お問い合わせ</h2>
-  <p class="lead clinic-only">相談の内容によって、窓口が分かれています。</p>
+  <p class="lead">相談の内容によって、窓口が分かれています。</p>
   <!-- ▼連絡先が決まったら、class="todo" の行を実際の情報に差し替える。電話は <a class="tel" href="tel:0180000000">018-000-0000</a>、メールは <a class="mail" href="mailto:xxx@example.jp">xxx@example.jp</a> -->
   <div class="con">
-    <article class="clinic-only"><h3><small>本事業に関すること（12月30日まで）</small>秋田大学 遠隔医療推進部門（AUTELM）</h3><div class="in">
+    <article><h3><small>本事業に関すること（12月30日まで）</small>秋田大学 遠隔医療推進部門（AUTELM）</h3><div class="in">
       <dl>
         <div><dt>電話</dt><dd><a class="tel" href="tel:0188017179">018-801-7179</a><br><b>12月28日（月）まで</b>の平日 <span class="nb">9～17時</span></dd></div>
         <div><dt>メール</dt><dd><a class="mail" href="mailto:pj2026@auic.or.jp">pj2026@auic.or.jp</a></dd><dd><b>12月30日（水）まで</b></dd></div>
