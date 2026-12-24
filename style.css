@@ -2382,26 +2382,32 @@ a.actmap-banner{
 
 .clinic-banner, .clinic-banner:hover{ display: block; background: #bf4300; color: #fff; text-decoration: none; }
 .clinic-banner:hover{ background: #a93b00; }
-.clinic-banner-inner{ display: flex; align-items: center; gap: 24px; max-width: 1000px; margin: 0 auto; padding: 14px 20px; }
+.clinic-banner-inner{ display: flex; align-items: center; gap: 20px; max-width: 1100px; margin: 0 auto; padding: 14px 20px; }
 .clinic-banner-text{ flex: 1; min-width: 0; }
 .clinic-banner span span span, .clinic-banner b{ display: inline-block; }
 .clinic-banner .clinic-banner-ttl, .clinic-banner .clinic-banner-info{ display: block; }
-.clinic-banner-ttl{ font-size: 27px; font-weight: bold; line-height: 1.4; }
+.clinic-banner-ttl{ font-size: 34px; font-weight: bold; line-height: 1.35; }
 .clinic-banner-q{ color: #ffe680; }
-.clinic-banner-info{ font-size: 17px; line-height: 1.6; }
-.clinic-banner img{ flex: none; width: 190px; height: auto; }
-.clinic-banner-btn{ flex: none; background: #ffd84d; color: #3d2b1f; font-size: 17px; font-weight: bold; border-radius: 8px; padding: 12px 22px; }
+.clinic-banner-info{ font-size: 20px; line-height: 1.6; }
+.clinic-banner img{ flex: none; width: 400px; height: auto; margin: -26px 0 -42px; position: relative; z-index: 2; } /* 車は枠からはみ出させる */
+.clinic-banner-btn{ flex: none; background: #ffd84d; color: #3d2b1f; font-size: 19px; font-weight: bold; border-radius: 8px; padding: 14px 22px; }
 .clinic-strip, .clinic-strip:hover{ display: block; background: #bf4300; color: #fff; font-size: 16px; font-weight: bold; line-height: 1.5; text-align: center; text-decoration: none; padding: 9px 16px; }
 .clinic-strip:hover{ background: #a93b00; }
 .clinic-strip span{ display: inline-block; }
 a.clinic-link, a.clinic-link:hover{ display: inline-block; background: #bf4300; color: #fff !important; font-weight: bold; text-decoration: none; border-radius: 8px; padding: 12px 22px; }
 .clinic-banner:focus-visible, .clinic-strip:focus-visible, a.clinic-link:focus-visible{ outline: 3px solid #3d2b1f; outline-offset: -3px; }
+@media screen and (max-width: 1099px){
+  .clinic-banner-inner{ display: block; position: relative; }
+  .clinic-banner-ttl{ font-size: 28px; max-width: 12em; }
+  .clinic-banner-info{ font-size: 17px; max-width: 43vw; }
+  .clinic-banner .clinic-banner-btn{ display: inline-block; margin-top: 8px; font-size: 17px; padding: 10px 20px; }
+  .clinic-banner img{ position: absolute; right: 4px; bottom: -24px; width: min(52vw, 430px); margin: 0; }
+}
 @media screen and (max-width: 767px){
-  .clinic-banner-inner{ display: grid; grid-template-columns: minmax(0, 1fr) 104px; gap: 8px 10px; padding: 12px 16px; }
-  .clinic-banner-ttl{ font-size: 20px; }
-  .clinic-banner-info{ font-size: 14px; }
-  .clinic-banner img{ width: 104px; }
-  .clinic-banner-btn{ grid-column: 1 / -1; text-align: center; font-size: 16px; padding: 9px; }
+  .clinic-banner-inner{ padding: 12px 16px 14px; }
+  .clinic-banner-ttl{ font-size: 25px; }
+  .clinic-banner-info{ font-size: 15px; max-width: 12em; }
+  .clinic-banner .clinic-banner-btn{ font-size: 16px; padding: 9px 16px; }
   .clinic-strip{ font-size: 14px; }
 }
 /* 終了日時を過ぎると js/clinic-period.js が html に clinic-ended を付ける */
