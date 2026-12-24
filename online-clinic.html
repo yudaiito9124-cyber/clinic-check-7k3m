@@ -26,7 +26,6 @@ i{font-style:normal;display:inline-block}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 30px;border-radius:8px;background:var(--y);color:var(--b);font-weight:700;font-size:19px;text-decoration:none;line-height:1.4;text-align:center}
 .btn:hover{background:#ffe680}
 .todo{background:#ffe45c;color:var(--b);border:2px dashed #a07800;border-radius:6px;padding:10px 14px;font-weight:700;line-height:1.5}
-.draft{background:var(--b);color:#fff;font-size:14px;line-height:1.5;padding-block:8px}
 header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--l)}
 header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
 header strong{font-size:21px;line-height:1.35}
@@ -141,7 +140,7 @@ footer .site{margin-top:20px;font-size:15px}
 @media(max-width:700px){footer{padding-bottom:110px}footer dl{grid-template-columns:minmax(0,1fr);gap:2px}footer dd{margin-bottom:10px}
 .bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:6;background:#fff;border-top:1px solid var(--l);padding:10px 16px}.bar .btn{width:100%;min-height:52px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-@media print{header,.bar,.draft{display:none!important}body{font-size:12pt}section{break-inside:avoid;padding-block:16px}}
+@media print{header,.bar{display:none!important}body{font-size:12pt}section{break-inside:avoid;padding-block:16px}}
 /* 終了日時を過ぎると js/clinic-period.js が html に clinic-ended を付け、表示が切り替わる。スクリプトが動かないときは期間中の表示のまま */
 .clinic-after{display:none}
 .clinic-ended .clinic-only{display:none!important}
@@ -153,7 +152,6 @@ footer .site{margin-top:20px;font-size:15px}
 </head>
 <body>
 
-<div class="draft" role="note"><p class="w">たたき台です。内容は確認中です。</p></div>
 <header><div class="w">
   <strong><i>年末年始</i> <i>オンライン診療</i></strong>
   <nav aria-label="ページ内の案内"><a class="clinic-only" href="#who">対象となる方</a><a class="clinic-only" href="#reserve">予約・持ち物</a><a class="clinic-only" href="#access">会場・駐車場</a><a class="clinic-only" href="#flow">当日の流れ</a><a class="clinic-only" href="#contact">お問い合わせ</a><a href="./index.html">AUTELMトップ</a></nav>
