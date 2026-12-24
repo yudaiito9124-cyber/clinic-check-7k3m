@@ -85,6 +85,11 @@ h3{font-size:22px;color:var(--o);margin:40px 0 10px}
 .maps .inv{fill:#fff}
 .acts{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin:0 0 34px}
 .acts .btn{background:var(--o);color:#fff}.acts .btn:hover{background:#a33900}
+.maps .road{stroke-width:20}.maps .road path{fill:none}
+.halo text{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+.credit{font-size:14px;margin-top:4px}
+.leg{margin-top:16px}.leg li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;margin-bottom:8px;font-size:16px;line-height:1.6}
+.maps .leg svg{width:44px;height:24px;border-radius:0;background:none}
 .steps{margin-top:22px;counter-reset:s}.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;margin-bottom:14px}
 .steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--o);color:#fff;font-weight:700;display:grid;place-items:center;line-height:1}
 .ban{background:var(--r);color:#fff;border-radius:10px;padding:16px 22px;font-weight:700;margin-top:32px}
@@ -213,37 +218,42 @@ footer .site{margin-top:20px;font-size:15px}
   <div class="maps">
   <figure>
     <h3>会場までの道</h3>
-    <svg viewBox="0 0 620 590" role="img" aria-labelledby="m1"><title id="m1">会場周辺の略図。南側の道路から入り、バスロータリーの手前で折り返して、映画館の南側にある会場に入る。</title>
-      <path class="road" d="M-10 456H262L484 572"/><path class="road" d="M650 306L484 572L470 610"/><path class="road" d="M34 -10V456"/>
-      <path class="road" style="stroke-width:28" d="M316 470V262"/>
-      <g fill="#f3dfbd"><rect x="66" y="100" width="58" height="310"/><path d="M190 40H312L552 306L478 384L352 236V190L190 160Z"/></g>
-      <rect x="128" y="186" width="68" height="138" fill="#e3b77c"/>
-      <circle cx="262" cy="248" r="30" fill="#fff" stroke="#cbbfae" stroke-width="10"/>
-      <rect x="150" y="334" width="140" height="92" fill="#ffd84d" stroke="#3d2b1f" stroke-width="5"/>
-      <path class="way" d="M318 456V306H262V340"/><path class="dash" d="M318 456V306H262V340"/><path d="M240 334H284L262 366Z" fill="#bf4300"/>
-      <text x="164" y="406" font-size="34">会場</text>
-      <g font-size="24"><text x="238" y="112">イオンモール秋田</text><text x="402" y="262"><tspan x="396" y="256">食料品</tspan><tspan x="396" y="286">売り場</tspan></text>
-      <text x="95" y="190" text-anchor="middle"><tspan x="95" y="196">立</tspan><tspan x="95" y="224">体</tspan><tspan x="95" y="252">駐</tspan><tspan x="95" y="280">車</tspan><tspan x="95" y="308">場</tspan></text>
-      <text><tspan x="150" y="228">映</tspan><tspan x="150" y="258">画</tspan><tspan x="150" y="288">館</tspan></text>
-      <text x="204" y="211" font-size="22">ロータリー</text></g>
-      <rect x="272" y="486" width="92" height="46" rx="6" fill="#bf4300"/><path d="M302 488L318 466L334 488Z" fill="#bf4300"/><text class="inv" x="318" y="519" font-size="28" text-anchor="middle">入口</text>
-      <g transform="translate(574 58)"><path d="M0 -38L16 6H-16Z" fill="#3d2b1f"/><text y="36" font-size="26" text-anchor="middle">北</text></g>
+    <svg viewBox="0 -14 720 620" role="img" aria-labelledby="m1"><title id="m1">会場周辺の地図。イオンモール秋田は四方を道路に囲まれ、北東側は県道61号。東の道路の向かいにフレスポ御所野、南の道路の向かいに秋田テルサがある。会場は敷地の南側、映画館とバスロータリーの近く。南の道路の、秋田テルサの向かいにある入口から入り、バスロータリーの手前で折り返して会場に入る。</title>
+      <path d="M545 234L389 448L447 472L507 474L532 486L594 533L716 347Z" fill="#fbf3e2"/>
+      <g fill="#f3dfbd" stroke="#dcc08e" stroke-width="1.5"><path d="M104 219L103 192L97 192V182H84L85 197H67L66 79H144V113H154L176 97H189L203 91L230 98L282 142L299 145L301 155L280 182L310 203V212L319 218L328 219L345 206L407 247L380 286L384 289L377 298L390 308L376 327L358 314L348 316L289 274L292 271L209 211L155 210L156 297L105 298Z"/>
+      <path d="M282 442L310 455L305 467L310 470L257 587L211 567L233 517L247 524L262 492L252 487L271 443L280 447Z"/>
+      <path d="M476 385L524 416L493 465L435 436L456 396ZM526 418L592 458L569 495L502 454ZM596 438L626 457L597 501L576 487ZM669 326L694 342L626 455L597 438ZM535 262L552 272L533 301L517 291ZM570 259L586 269L571 285L560 274ZM615 292L633 302L622 311L610 300Z"/></g>
+      <path d="M105 298V318H128L129 347H72V316H68L67 197H85L84 182H97V192H103Z" fill="#e6d3b3" stroke="#dcc08e" stroke-width="1.5"/>
+      <g class="road"><path d="M34 5L30 -40M-20 6L34 5L99 3L171 10L206 20L250 38L317 80L539 223L724 344L760 368"/><path d="M34 5L37 381M-20 381H199L232 385L257 396L370 466"/><path d="M800 -4L677 78L614 135L536 221L366 465L340 521L325 555L295 640"/><path d="M724 344L599 541L583 567L557 596L530 616"/><path d="M236 384V279" style="stroke-width:13"/></g>
+      <circle cx="219" cy="263" r="14" fill="#fff" stroke="#e4ddd2" stroke-width="8"/>
+      <path d="M185 356L120 440" stroke="#3d2b1f" stroke-width="3"/>
+      <rect x="172" y="293" width="47" height="62" fill="#ffd84d" stroke="#3d2b1f" stroke-width="4"/>
+      <path class="way" style="stroke-width:10" d="M236 392V284H204V312"/><path class="dash" style="stroke-width:3.5" d="M236 392V284H204V312"/><path d="M190 309H218L204 330Z" fill="#bf4300"/>
+      <g class="halo" text-anchor="middle"><text x="186" y="166" font-size="26">イオンモール秋田</text><text x="336" y="255" font-size="22">食料品</text><text x="336" y="280" font-size="22">売り場</text><text x="200" y="241" font-size="20">ロータリー</text>
+      <text font-size="20"><tspan x="87" y="222">立</tspan><tspan x="87" y="245">体</tspan><tspan x="87" y="268">駐</tspan><tspan x="87" y="291">車</tspan><tspan x="87" y="314">場</tspan></text><text font-size="20"><tspan x="131" y="236">映</tspan><tspan x="131" y="259">画</tspan><tspan x="131" y="282">館</tspan></text>
+      <text x="572" y="358" font-size="26">フレスポ御所野</text><text x="262" y="534" font-size="26">秋田テルサ</text><text transform="translate(424 126) rotate(33)" font-size="23">県道61号</text></g>
+      <rect x="30" y="438" width="130" height="58" rx="6" fill="#ffd84d" stroke="#3d2b1f" stroke-width="4"/><text x="95" y="479" font-size="34" text-anchor="middle">会場</text>
+      <path d="M222 408L236 390L250 408Z" fill="#bf4300"/><rect x="194" y="404" width="84" height="40" rx="6" fill="#bf4300"/><text class="inv" x="236" y="433" font-size="26" text-anchor="middle">入口</text>
+      <g transform="translate(585 52)"><path d="M0 -38L16 6H-16Z" fill="#3d2b1f"/><text y="34" font-size="26" text-anchor="middle">北</text></g>
     </svg>
-    <p style="margin-top:12px">南側の道路から入り、バスロータリーの手前で折り返して会場に入ります。図は略図です。</p>
+    <p style="margin-top:12px">イオンモール秋田の南側の道路から入ります。入口は、秋田テルサの向かいです。バスロータリーの手前で折り返して、会場に入ってください。</p>
+    <p class="credit">主な道路と建物だけを描いた略図です。地図データ <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></p>
   </figure>
   <figure>
     <h3>駐車場の中の進み方</h3>
-    <svg viewBox="0 0 620 690" role="img" aria-labelledby="m2"><title id="m2">駐車場の略図。右上の入口から入ってまっすぐ進み、奥の斜線の駐車枠に停める。帰りは左下の出口から出る。手前は一般のお客さま用で停められない。仮設トイレは左側、事務室の隣にある。</title>
+    <svg viewBox="0 0 620 690" role="img" aria-labelledby="m2"><title id="m2">駐車場の略図。右上の入口から入ってまっすぐ進む。途中の赤い点線のところにゲートがあり、係員がいる。ゲートを通り、奥の斜線の駐車枠に停める。帰りは左下の出口から出る。手前は一般のお客さま用で停められない。仮設トイレは左側、事務室の隣にある。</title>
       <defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#fff3d0"/><path d="M0 0V12" stroke="#f0a040" stroke-width="6"/></pattern></defs>
       <path d="M496 76H160V160M160 196V590M160 630V670H612V76H570" fill="none" stroke="#8a7d70" stroke-width="6"/>
-      <rect x="214" y="86" width="280" height="226" fill="#ddd6cc"/><rect x="572" y="86" width="36" height="314" fill="#ddd6cc"/>
-      <rect x="250" y="336" width="244" height="74" fill="#ddd6cc"/>
-      <path d="M163 324H608" stroke="#a50021" stroke-width="7" stroke-dasharray="9 9"/>
-      <g font-size="25" text-anchor="middle"><text x="354" y="184">一般のお客さま用</text><text x="354" y="220" font-size="23">（停められません）</text><text x="372" y="382">管理用</text></g>
+      <rect x="214" y="86" width="280" height="196" fill="#ddd6cc"/><rect x="572" y="86" width="36" height="314" fill="#ddd6cc"/>
+      <rect x="250" y="354" width="244" height="68" fill="#ddd6cc"/>
+      <path d="M163 318H498M568 318H608" stroke="#a50021" stroke-width="7" stroke-dasharray="9 9"/>
+      <g font-size="25" text-anchor="middle"><text x="354" y="176">一般のお客さま用</text><text x="354" y="212" font-size="23">（停められません）</text><text x="372" y="397">管理用</text></g>
       <g fill="url(#h)" stroke="#a3560b" stroke-width="3"><rect x="250" y="450" width="244" height="96"/><rect x="572" y="412" width="36" height="200"/><rect x="226" y="622" width="344" height="46"/></g>
       <g fill="#fff" stroke="#a3560b" stroke-width="5"><circle cx="372" cy="498" r="25"/><circle cx="590" cy="512" r="17"/><circle cx="398" cy="645" r="19"/></g>
       <g text-anchor="middle"><text x="372" y="509" font-size="32">P</text><text x="590" y="520" font-size="22">P</text><text x="398" y="654" font-size="25">P</text></g>
       <path class="way" d="M533 40V584H214L186 610H118"/><path class="dash" d="M533 40V584H214L186 610H118"/><path d="M126 588V632L92 610Z" fill="#bf4300"/>
+      <g fill="#a50021"><rect x="496" y="296" width="9" height="44" rx="2"/><rect x="561" y="296" width="9" height="44" rx="2"/></g>
+      <path d="M482 306L496 318L482 330Z" fill="#a50021"/><rect x="200" y="295" width="284" height="46" rx="6" fill="#fff" stroke="#a50021" stroke-width="4"/><g fill="#a50021"><circle cx="223" cy="308" r="7"/><path d="M210 335V328Q210 317 223 317T236 328V335Z"/></g><text x="361" y="326" font-size="22" text-anchor="middle">ゲート（係員がいます）</text>
       <rect x="163" y="346" width="46" height="92" fill="#6b4226"/><rect x="163" y="452" width="46" height="38" fill="#0b6fa4"/>
       <g font-size="24"><text class="inv" font-size="22"><tspan x="175" y="374">事</tspan><tspan x="175" y="400">務</tspan><tspan x="175" y="426">室</tspan></text><text class="inv" x="186" y="479" font-size="21" text-anchor="middle">WC</text>
       <text><tspan x="78" y="462" text-anchor="middle">仮設</tspan><tspan x="78" y="490" text-anchor="middle">トイレ</tspan></text></g>
@@ -251,7 +261,12 @@ footer .site{margin-top:20px;font-size:15px}
       <rect x="298" y="560" width="148" height="48" rx="6" fill="#bf4300"/><text class="inv" x="372" y="594">2 停める</text>
       <rect x="2" y="640" width="124" height="48" rx="6" fill="#bf4300"/><text class="inv" x="64" y="674">3 出口</text></g>
     </svg>
-    <ol class="steps"><li>入口から入り、まっすぐ奥へ進みます。</li><li>斜線の駐車枠（P）に停め、車内でお待ちください。灰色の場所には停めないでください。</li><li>お帰りは、入口とは別の出口から出てください。</li></ol>
+    <ul class="leg">
+      <li><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12H44" stroke="#a50021" stroke-width="7" stroke-dasharray="9 8"/></svg><span><b>赤い点線</b>　ここから先は、一般の車は入れません。診療を受ける方は、ゲートを通って中に入ります。</span></li>
+      <li><svg viewBox="0 0 44 24" aria-hidden="true"><rect x="1" y="1" width="42" height="22" fill="url(#h)" stroke="#a3560b" stroke-width="2"/></svg><span><b>斜線</b>　診療を受ける方の駐車枠</span></li>
+      <li><svg viewBox="0 0 44 24" aria-hidden="true"><rect width="44" height="24" fill="#ddd6cc"/></svg><span><b>灰色</b>　一般のお客さま用・管理用（停めないでください）</span></li>
+    </ul>
+    <ol class="steps"><li>入口から入り、まっすぐ進みます。途中にゲートがあり、係員がいます。案内に従って、そのまま奥へお進みください。</li><li>斜線の駐車枠（P）に停め、車内でお待ちください。</li><li>お帰りは、入口とは別の出口から出てください。</li></ol>
     <p>仮設トイレを使うときは、駐車場のスタッフか事務室に声をかけてください。</p>
   </figure></div>
   <p class="ban">かぜ症状のある方は、イオンモールの建物内に入れません。</p>
