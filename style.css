@@ -2382,48 +2382,37 @@ a.actmap-banner{
 
 .clinic-banner, .clinic-banner:hover{ display: block; background: #bf4300; color: #fff; text-decoration: none; }
 .clinic-banner:hover{ background: #a93b00; }
-.clinic-banner-inner{ display: flex; align-items: center; justify-content: center; gap: 26px; padding: 12px 20px; }
-.clinic-banner-text{ flex: none; }
-.clinic-banner span span span, .clinic-banner b{ display: inline-block; }
-.clinic-banner .clinic-banner-ttl, .clinic-banner .clinic-banner-info{ display: block; }
-.clinic-banner-ttl{ font-size: 28px; font-weight: bold; line-height: 1.4; }
+.clinic-banner-inner{ display: grid; grid-template-columns: auto auto; justify-content: center; column-gap: 28px; padding: 0 20px; }
+.clinic-banner-ttl{ grid-area: 1 / 1; padding: 9px 0 7px; font-size: clamp(21px, 2.7vw, 28px); font-weight: bold; line-height: 1.4; white-space: nowrap; }
 .clinic-banner-q{ color: #ffe680; }
-.clinic-banner .clinic-banner-name{ display: block; }
-.clinic-banner-name, .clinic-banner-info{ font-size: 17px; line-height: 1.6; }
-.clinic-banner img{ flex: none; width: 190px; height: auto; }
-.clinic-banner-btn{ flex: none; background: #ffd84d; color: #3d2b1f; font-size: 17px; font-weight: bold; border-radius: 8px; padding: 12px 20px; }
-@media screen and (min-width: 1260px){
-  .clinic-banner .clinic-banner-name, .clinic-banner .clinic-banner-info{ display: inline-block; margin-right: 8px; }
-}
-@media screen and (min-width: 1000px){
-  .clinic-banner-info br{ display: none; }
-  .clinic-banner-info b + br + span{ margin-left: 8px; }
-}
+/* 薄いオレンジの欄。影を左右に伸ばして、画面の端まで色を付ける */
+.clinic-banner-detail{ grid-area: 2 / 1; display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 7px 0 10px; background: #fcf5da; box-shadow: 0 0 0 100vmax #fcf5da; clip-path: inset(0 -100vmax); color: #3d2b1f; }
+.clinic-banner-name{ display: block; color: #bf4300; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.35; white-space: nowrap; }
+.clinic-banner-info{ display: block; font-size: 17px; line-height: 1.5; }
+.clinic-banner-info > *{ display: inline-block; }
+.clinic-banner img{ grid-area: 1 / 2 / 3 / 3; align-self: center; position: relative; z-index: 1; width: 200px; height: auto; }
+.clinic-banner-btn{ flex: none; background: #bf4300; color: #fff; font-size: 17px; font-weight: bold; border-radius: 8px; padding: 10px 18px; }
 .clinic-strip, .clinic-strip:hover{ display: block; background: #bf4300; color: #fff; font-size: 16px; font-weight: bold; line-height: 1.5; text-align: center; text-decoration: none; padding: 9px 16px; }
 .clinic-strip:hover{ background: #a93b00; }
 .clinic-strip span{ display: inline-block; }
 a.clinic-link, a.clinic-link:hover{ display: inline-block; background: #bf4300; color: #fff !important; font-weight: bold; text-decoration: none; border-radius: 8px; padding: 12px 22px; }
 .clinic-banner:focus-visible, .clinic-strip:focus-visible, a.clinic-link:focus-visible{ outline: 3px solid #3d2b1f; outline-offset: -3px; }
-@media screen and (max-width: 1259px){
-  .clinic-banner-ttl{ max-width: 14.5em; }
-}
-@media screen and (max-width: 900px){
-  .clinic-banner-inner{ gap: 14px; padding: 12px 14px; }
+@media screen and (max-width: 940px){
+  .clinic-banner-inner{ column-gap: 16px; padding: 0 14px; }
   .clinic-banner img{ width: 180px; }
-  .clinic-banner-ttl{ font-size: 25px; }
-  .clinic-banner-name{ font-size: 16px; }
-  .clinic-banner-info{ font-size: 15px; }
-  .clinic-banner-btn{ font-size: 16px; padding: 11px 14px; }
+  .clinic-banner-info{ font-size: 16px; }
+  .clinic-banner-info > *{ display: block; }
+  .clinic-banner-btn{ font-size: 16px; padding: 10px 14px; }
 }
 @media screen and (max-width: 767px){
-  .clinic-banner-inner{ display: grid; grid-template-columns: auto minmax(0, 190px); justify-content: space-between; gap: 6px 10px; padding: 12px 16px; }
-  .clinic-banner-text{ display: contents; }
-  .clinic-banner .clinic-banner-ttl{ grid-column: 1 / -1; font-size: min(24px, 6.3vw); max-width: none; }
-  .clinic-banner-ttl > span:first-child{ display: block !important; }
-  .clinic-banner-name{ grid-column: 1 / -1; font-size: min(18px, 5vw); line-height: 1.4; }
-  .clinic-banner-info{ align-self: start; font-size: 15px; max-width: 12em; }
-  .clinic-banner img{ width: 100%; }
-  .clinic-banner-btn{ grid-column: 1 / -1; text-align: center; font-size: 16px; padding: 9px; }
+  .clinic-banner-inner{ grid-template-columns: minmax(0, 1fr); padding: 0 16px; }
+  .clinic-banner-ttl{ font-size: min(24px, 6.3vw); padding: 10px 0 8px; }
+  .clinic-banner-ttl > span{ display: block; }
+  .clinic-banner img{ grid-area: 1 / 1; justify-self: end; align-self: end; width: min(31vw, 190px); margin-bottom: -8px; }
+  .clinic-banner-detail{ display: block; padding: 10px 0 12px; }
+  .clinic-banner-name{ font-size: min(24px, 5.4vw); }
+  .clinic-banner-info{ font-size: 15px; }
+  .clinic-banner-btn{ display: block; margin-top: 8px; text-align: center; padding: 9px; }
   .clinic-strip{ font-size: 14px; }
 }
 /* 終了日時を過ぎると js/clinic-period.js が html に clinic-ended を付ける */
