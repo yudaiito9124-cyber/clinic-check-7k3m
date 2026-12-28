@@ -81,7 +81,12 @@ h3{font-size:22px;color:var(--o);margin:40px 0 10px}
 .res .btn{width:100%}.res .soon{margin-top:24px;background:#fff;color:var(--b);border:5px solid var(--y);border-radius:12px;padding:18px 12px 20px;text-align:center;font-size:20px;font-weight:700;line-height:1.5}.res .soon b{display:block;color:var(--o);font-size:clamp(32px,3.4vw,40px);line-height:1.35;white-space:nowrap}
 .bring{background:#fff;color:var(--b);border-radius:10px;padding:26px 28px}
 .bring h3{margin:0 0 6px}
-.bring li{padding:14px 0;border-top:1px solid var(--l);line-height:1.6}.bring li b{display:block;font-size:19px}
+.bring>ul>li{padding:16px 0;border-top:1px solid var(--l);line-height:1.6}.bring>ul>li:last-child{padding-bottom:0}.bring b{display:block;font-size:20px}.bring p{font-size:16px}
+/* 持ち物の内訳。ol は番号、ul は点を付ける */
+.bring li li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;margin-top:8px}
+.bring ol{counter-reset:b}.bring ol li{counter-increment:b}
+.bring li li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--o);margin:.6em auto 0}
+.bring ol li::before{content:counter(b);width:26px;height:26px;margin:1px 0 0;color:#fff;font-size:15px;font-weight:700;line-height:1;display:grid;place-items:center}
 @media(max-width:760px){.res{grid-template-columns:minmax(0,1fr)}}
 
 #access{background:var(--c)}
@@ -212,9 +217,12 @@ footer .site{margin-top:20px;font-size:15px}
     <!-- ▲受付終了後は、この部分を <p>受付は終了しました。</p> に差し替える -->
   </div>
   <div class="bring"><h3>持ち物</h3><ul>
-    <li><b>マイナ保険証</b>または健康保険の資格を確認できる書類</li>
-    <li><b>顔写真付きの身分証明書</b>マイナンバーカード、運転免許証など</li>
-    <li><b>現金</b>検査キット代 2,200円（希望者のみ）と、お薬代</li>
+    <li><b><i>保険確認が</i><i>できるもの</i></b><p>下記のいずれか</p>
+      <ol><li>「資格確認書」</li><li><span><i>「マイナンバーカード」と</i><i>「資格情報のお知らせ」の</i><i><strong>両方</strong></i></span></li></ol></li>
+    <li><b><i>身分を証明</i><i>できるもの</i></b><p>写真付きの身分証明書</p>
+      <ol><li>マイナンバーカード</li><li>運転免許証　など</li></ol></li>
+    <li><b>現金</b><p>現金での支払いしか<i>対応できません</i></p>
+      <ul><li><span>検査キット代 2,200円<i>（希望者のみ）</i></span></li><li>お薬代</li></ul></li>
   </ul></div>
 </div></section>
 
