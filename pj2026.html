@@ -89,6 +89,32 @@ h3{font-size:22px;color:var(--o);margin:40px 0 10px}
 .bring ol li::before{content:counter(b);width:26px;height:26px;margin:1px 0 0;color:#fff;font-size:15px;font-weight:700;line-height:1;display:grid;place-items:center}
 @media(max-width:760px){.res{grid-template-columns:minmax(0,1fr)}}
 
+/* 保険の確認。質問（.ask）から2つのルートに分かれ（.fork）、最後に合流する（.join）。スマホでも横に2つ並べて分岐を見せる */
+#insurance h2{font-size:min(6.8vw,clamp(28px,4.4vw,40px))}#insurance h3{font-size:min(6vw,clamp(22px,2.8vw,28px));line-height:1.4;margin:34px 0 14px}
+.ins{--g:clamp(10px,3vw,32px);max-width:860px;margin-inline:auto}.ins .ng{--k:var(--r)}.ins>div{--k:var(--o)}
+.ask{border-radius:12px;background:var(--b2);color:#fff;font-weight:700;font-size:clamp(20px,2.6vw,25px);line-height:1.4;text-align:center;padding:14px}
+.fork,.route{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--g)}
+.fork{position:relative;height:86px}.fork::before{content:"";position:absolute;left:calc(50% - 3px);top:0;width:6px;height:18px;background:var(--b2)}
+.fork div{position:relative;display:grid;place-items:center;padding-top:8px;background:linear-gradient(var(--k),var(--k)) center bottom/6px calc(100% - 18px) no-repeat}
+.fork div::before{content:"";position:absolute;top:15px;height:6px;background:var(--k);left:calc(50% - 3px);right:calc(var(--g)/-2)}.fork .ng::before{left:calc(var(--g)/-2);right:calc(50% - 3px)}
+.fork div::after,.join::after{content:"";position:absolute;bottom:0;left:calc(50% - 12px);border:12px solid transparent;border-bottom:0;border-top:14px solid var(--k)}
+.fork b{position:relative;background:var(--k);color:#fff;border-radius:99px;padding:3px 18px;font-size:18px;line-height:1.5}
+.join{height:52px}.join::before{top:auto;bottom:10px;height:22px}.join div{background-position:center top;background-size:6px 18px}.join div::after{display:none}.join::after{border-top-color:var(--b2)}
+.route article{display:grid;grid-row:span 7;grid-template-rows:subgrid;border:3px solid var(--k);border-radius:12px;overflow:hidden}
+/* 確認の方法。2種類を上下に並べる */
+.docs{display:grid;grid-row:span 4;grid-template-rows:subgrid;padding:14px clamp(8px,2vw,20px) 20px;text-align:center}.docs>p{font-weight:700;line-height:1.45;padding-bottom:10px}.docs>p strong{color:var(--k);font-size:1.25em}
+.m{background:var(--c);border-radius:10px;padding:14px clamp(6px,1.5vw,16px) 16px;align-content:center;display:grid;gap:10px;justify-items:center}
+.route h5{margin:0;font-size:clamp(16px,2.2vw,19px);line-height:1.4}.route h5 b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--k);color:#fff;font-size:16px;line-height:1;margin-right:6px}
+.docs svg{display:block;width:100%;max-width:150px;margin:0 auto}#insurance text{font-family:inherit;font-weight:700;font-size:14px;fill:var(--b)}
+.both{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:start;width:100%}.both figure{margin:0}.both figcaption{font-weight:700;font-size:15px;line-height:1.4;margin-top:6px}
+.or{font-weight:700;color:var(--k);padding:8px 0;line-height:1.4}.plus{font-weight:700;font-size:30px;line-height:1;color:var(--k);align-self:center}
+.route h4{margin:0;padding:12px 10px 14px;background:var(--k);color:#fff;font-size:clamp(18px,2.6vw,24px);line-height:1.35;text-align:center}.route h4 small{display:block;font-size:.8em;color:#ffe680}
+.route dl{display:grid;grid-row:span 2;grid-template-rows:subgrid;text-align:center}.route dl div{padding:14px 8px 16px;line-height:1.5;border-top:1px solid var(--l)}
+.route dt{font-weight:700;font-size:16px}.route dd strong{display:block;font-size:clamp(20px,3vw,27px);line-height:1.35;color:var(--k)}.route dd small{display:block;font-size:15px;margin-top:4px}
+.post{border:3px solid var(--b2);border-radius:12px;padding:14px 16px;display:flex;align-items:center;justify-content:center;gap:16px;font-weight:700;font-size:clamp(18px,2.6vw,22px);line-height:1.45}.post svg{flex:none;width:48px;color:var(--o)}.post strong{color:var(--o)}
+#insurance .credit{margin-top:12px}
+@media(max-width:700px){.both{grid-template-columns:minmax(0,1fr);justify-items:center}.docs svg{max-width:120px}}
+
 #access{background:var(--c)}
 .maps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 40px;align-items:start}
 .maps figure{margin:0}.maps svg{display:block;width:100%;height:auto;background:#fff;border-radius:10px}
@@ -224,6 +250,36 @@ footer .site{margin-top:20px;font-size:15px}
     <li><b>現金</b><p>現金での支払いしか<i>対応できません</i></p>
       <ul><li><span>検査キット代 2,200円<i>（希望者のみ）</i></span></li><li>お薬代</li></ul></li>
   </ul></div>
+</div></section>
+
+<section id="insurance" class="clinic-only"><div class="w">
+  <h2><i>マイナンバーカードだけでは</i><i>保険の確認ができません</i></h2>
+  <p>国のシステムメンテナンスのため、<i><strong>12月29日（火）～1月4日（月）朝</strong></i>の間は、<i>マイナンバーカードのみでの</i><i>保険確認ができなくなります。</i><br>受診の際は、<i>下の<strong>1か2のどちらか</strong>を</i><i>必ずお持ちください。</i></p>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="myna" viewBox="0 0 160 104"><rect x="2" y="2" width="156" height="100" rx="9" fill="#fff" stroke="#6b4226" stroke-width="3"/><path d="M14 18H70M14 31H58" stroke="#d9c7b0" stroke-width="6"/><rect x="14" y="44" width="42" height="48" fill="#fcf5da" stroke="#d9c7b0" stroke-width="2"/><circle cx="35" cy="61" r="9" fill="#6b4226"/><path d="M18 91C18 77 26 73 35 73S52 77 52 91Z" fill="#6b4226"/><rect x="120" y="36" width="24" height="19" rx="4" fill="#ffd84d" stroke="#a3560b" stroke-width="2"/><path d="M68 70H144M68 84H126" stroke="#d9c7b0" stroke-width="6"/><text x="148" y="24" text-anchor="end" fill="#3d2b1f" font-size="14" font-weight="700">個人番号</text></symbol></svg>
+  <h3><i>お持ちの書類によって、</i><i>2つのルートに分かれます</i></h3>
+  <div class="ins">
+    <p class="ask"><i>保険の確認に必要な書類を</i><i>お持ちですか？</i></p>
+    <div class="fork" aria-hidden="true"><div><b>はい</b></div><div class="ng"><b>いいえ</b></div></div>
+    <div class="route">
+      <article><h4><small>ルートA</small><i>保険の確認が</i><i>できる</i></h4>
+        <div class="docs"><p><i>確認の方法は</i><i><strong>2種類</strong></i></p>
+          <div class="m"><h5><b>1</b><i>資格確認書</i></h5><svg viewBox="0 0 160 104" aria-hidden="true"><rect x="2" y="2" width="156" height="100" rx="9" fill="#ffefb0" stroke="#6b4226" stroke-width="3"/><text x="14" y="27" style="font-size:17px">資格確認書</text><path d="M14 44H104M14 58H92M14 72H104M14 86H80" stroke="#cfae62" stroke-width="6"/><rect x="118" y="62" width="26" height="26" fill="none" stroke="#a50021" stroke-width="3"/></svg></div>
+          <span class="or">または</span>
+          <div class="m"><h5><b>2</b><i>両方そろえる</i></h5><div class="both"><figure><svg viewBox="0 0 160 104" aria-hidden="true"><use href="#myna"/></svg><figcaption><i>マイナンバー</i><i>カード</i></figcaption></figure><span class="plus" aria-label="と">＋</span><figure><svg viewBox="0 0 160 104" aria-hidden="true"><path d="M34 2H126V102H34Z" fill="#fff" stroke="#6b4226" stroke-width="3"/><text x="80" y="22" text-anchor="middle" style="font-size:9.4px">資格情報のお知らせ</text><path d="M44 36H116M44 48H104M44 60H116M44 72H98M44 84H110" stroke="#d9c7b0" stroke-width="5"/></svg><figcaption><i>資格情報の</i><i>お知らせ</i></figcaption></figure></div></div></div>
+        <dl><div><dt>診療費</dt><dd><strong><i>健康保険が</i><i>使えます</i></strong></dd></div>
+        <div><dt>お薬</dt><dd><strong><i>処方</i><i>できます</i></strong><small>医師が必要と<i>判断した場合</i></small></dd></div></dl></article>
+      <article class="ng"><h4><small>ルートB</small><i>保険の確認が</i><i>できない</i></h4>
+        <div class="docs"><p><i>このような方が</i><i>当てはまります</i></p>
+          <div class="m"><h5><i>マイナンバー</i><i>カードだけ</i></h5><svg viewBox="0 0 160 104" aria-hidden="true"><use href="#myna"/></svg></div>
+          <span class="or">または</span>
+          <div class="m"><h5><i>書類を何も</i><i>お持ちでない</i></h5><div class="both"><svg viewBox="0 0 160 104" aria-hidden="true"><rect x="3" y="3" width="154" height="98" rx="9" fill="none" stroke="#b9a48c" stroke-width="3" stroke-dasharray="9 7"/></svg><span></span><svg viewBox="0 0 160 104" aria-hidden="true"><path d="M34 3H126V101H34Z" fill="none" stroke="#b9a48c" stroke-width="3" stroke-dasharray="9 7"/></svg></div></div></div>
+        <dl><div><dt>診療費</dt><dd><strong><i>全額（10割）</i><i>負担</i></strong><small>後日、保険の確認が<i>できたら</i><i>差額を</i><i>返金します</i></small></dd></div>
+        <div><dt>お薬</dt><dd><strong><i>処方</i><i>できません</i></strong><small>お薬なしの<i>診察になります</i></small></dd></div></dl></article>
+    </div>
+    <div class="fork join" aria-hidden="true"><div></div><div class="ng"></div></div>
+    <p class="post"><svg viewBox="0 0 48 34" aria-hidden="true"><rect x="2" y="2" width="44" height="30" rx="3" fill="#fff" stroke="currentColor" stroke-width="3.5"/><path d="M3 5L24 20L45 5" fill="none" stroke="currentColor" stroke-width="3.5"/></svg><span><i>どちらのルートでも、</i><i>診断書は</i><i><strong>後日郵送</strong>します</i></span></p>
+  </div>
+  <p class="credit">図は見本です。実物の色や形は、加入している健康保険によって異なります。</p>
 </div></section>
 
 <section id="access" class="clinic-only"><div class="w">
