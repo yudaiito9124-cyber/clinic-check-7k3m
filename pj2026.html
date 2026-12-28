@@ -103,7 +103,7 @@ h3{font-size:22px;color:var(--o);margin:40px 0 10px}
 .maps .leg svg{width:44px;height:24px;border-radius:0;background:none}
 .steps{margin-top:22px;counter-reset:s}.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;margin-bottom:14px}
 .steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--o);color:#fff;font-weight:700;display:grid;place-items:center;line-height:1}
-.ban{background:var(--r);color:#fff;border-radius:10px;padding:16px 22px;font-weight:700;margin-top:32px}
+.ban a{color:#fff}.ban{background:var(--r);color:#fff;border-radius:10px;padding:16px 22px;font-weight:700;margin-top:32px}
 @media(max-width:760px){.maps{grid-template-columns:minmax(0,1fr)}.acts .btn{width:100%}}
 
 .flow{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px 56px;align-items:start}
@@ -197,7 +197,7 @@ footer .site{margin-top:20px;font-size:15px}
   <ul class="notes">
     <li>かぜ以外は健康で、ご自身で歩いて階段の昇り降りができる方が対象です</li>
     <li>自家用車で、ご家族等と一緒にご来場ください</li>
-    <li>事前にWeb予約をしてください</li>
+    <li>事前に<a href="#reserve">Web予約</a>をしてください</li>
     <li>けがや、かぜ以外の病気の相談をしたい方や、持病が複数ある方は対象となりません</li>
   </ul>
 </div></section>
@@ -275,7 +275,7 @@ footer .site{margin-top:20px;font-size:15px}
     </ul>
     <ol class="steps"><li>入口から入り、まっすぐ進みます。途中にゲートがあり、係員がいます。案内に従って、そのまま奥へお進みください。</li><li>斜線の駐車枠（P）に停め、車内でお待ちください。</li><li>お帰りは、入口とは別の出口から出てください。</li></ol>
   </figure></div>
-  <p class="ban"><i>【事前予約が必要です】</i>　<i>かぜ症状のある方は、</i><i>イオンモールの</i><i>建物内に入れません。</i><i><i>時間に余裕をもって</i><i>15:00までに</i><i>お越しください。</i></i></p>
+  <p class="ban"><i>【<a href="#reserve">事前予約が必要です</a>】</i>　<i>かぜ症状のある方は、</i><i>イオンモールの</i><i>建物内に入れません。</i><i><i>時間に余裕をもって</i><i>15:00までに</i><i>お越しください。</i></i></p>
 </div></section>
 
 <section id="flow" class="clinic-only"><div class="w">
@@ -283,7 +283,7 @@ footer .site{margin-top:20px;font-size:15px}
   <dl class="dur"><div><dt>検査なし</dt><dd><b>45</b>分以上</dd></div><div><dt>検査あり</dt><dd><b>90</b>分以上</dd></div></dl>
   <p class="durn">受付から終了までの目安です。何人か並ぶ場合は、さらに時間がかかることがあります。受付のあとも、診療の順番が前後することがあります。</p>
   <div class="flow"><ol>
-    <li><span class="ic"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 640 512" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M544 192h-16L419.22 56.02A64.025 64.025 0 0 0 369.24 32H155.33c-26.17 0-49.7 15.93-59.42 40.23L48 194.26C20.44 201.4 0 226.21 0 256v112c0 8.84 7.16 16 16 16h48c0 53.02 42.98 96 96 96s96-42.98 96-96h128c0 53.02 42.98 96 96 96s96-42.98 96-96h48c8.84 0 16-7.16 16-16v-80c0-53.02-42.98-96-96-96zM160 432c-26.47 0-48-21.53-48-48s21.53-48 48-48 48 21.53 48 48-21.53 48-48 48zm72-240H116.93l38.4-96H232v96zm48 0V96h89.24l76.8 96H280zm200 240c-26.47 0-48-21.53-48-48s21.53-48 48-48 48 21.53 48 48-21.53 48-48 48z"></path></svg></span><div><h3><b>1</b>受付</h3><p><em>予約後</em>、現地に到着したら、車内でお待ちください。スタッフがうかがいます。</p></div></li>
+    <li><span class="ic"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 640 512" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M544 192h-16L419.22 56.02A64.025 64.025 0 0 0 369.24 32H155.33c-26.17 0-49.7 15.93-59.42 40.23L48 194.26C20.44 201.4 0 226.21 0 256v112c0 8.84 7.16 16 16 16h48c0 53.02 42.98 96 96 96s96-42.98 96-96h128c0 53.02 42.98 96 96 96s96-42.98 96-96h48c8.84 0 16-7.16 16-16v-80c0-53.02-42.98-96-96-96zM160 432c-26.47 0-48-21.53-48-48s21.53-48 48-48 48 21.53 48 48-21.53 48-48 48zm72-240H116.93l38.4-96H232v96zm48 0V96h89.24l76.8 96H280zm200 240c-26.47 0-48-21.53-48-48s21.53-48 48-48 48 21.53 48 48-21.53 48-48 48z"></path></svg></span><div><h3><b>1</b>受付</h3><p><em><a href="#reserve">予約</a>後</em>、現地に到着したら、車内でお待ちください。スタッフがうかがいます。</p></div></li>
     <li><span class="ic"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 480 512" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M477.7 186.1L309.5 18.3c-3.1-3.1-8.2-3.1-11.3 0l-34 33.9c-3.1 3.1-3.1 8.2 0 11.3l11.2 11.1L33 316.5c-38.8 38.7-45.1 102-9.4 143.5 20.6 24 49.5 36 78.4 35.9 26.4 0 52.8-10 72.9-30.1l246.3-245.7 11.2 11.1c3.1 3.1 8.2 3.1 11.3 0l34-33.9c3.1-3 3.1-8.1 0-11.2zM318 256H161l148-147.7 78.5 78.3L318 256z"></path></svg></span><div><h3><b>2</b>検査</h3><p><strong>【希望者】</strong>予約時に希望した方は、薬剤師の説明を聞いてキットを購入し、<em>ご自身で検査</em>します。</p></div></li>
     <li><span class="ic"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M447.1 112c-34.2.5-62.3 28.4-63 62.6-.5 24.3 12.5 45.6 32 56.8V344c0 57.3-50.2 104-112 104-60 0-109.2-44.1-111.9-99.2C265 333.8 320 269.2 320 192V36.6c0-11.4-8.1-21.3-19.3-23.5L237.8.5c-13-2.6-25.6 5.8-28.2 18.8L206.4 35c-2.6 13 5.8 25.6 18.8 28.2l30.7 6.1v121.4c0 52.9-42.2 96.7-95.1 97.2-53.4.5-96.9-42.7-96.9-96V69.4l30.7-6.1c13-2.6 21.4-15.2 18.8-28.2l-3.1-15.7C107.7 6.4 95.1-2 82.1.6L19.3 13C8.1 15.3 0 25.1 0 36.6V192c0 77.3 55.1 142 128.1 156.8C130.7 439.2 208.6 512 304 512c97 0 176-75.4 176-168V231.4c19.1-11.1 32-31.7 32-55.4 0-35.7-29.2-64.5-64.9-64zm.9 80c-8.8 0-16-7.2-16-16s7.2-16 16-16 16 7.2 16 16-7.2 16-16 16z"></path></svg></span><div><h3><b>3</b>診察</h3><p>診療車へ移動し、看護師の同席のもと、<em>医師が画面ごしに診察</em>します。特段の準備・操作などは不要です。</p></div></li>
     <li><span class="ic"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 576 512" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M112 32C50.1 32 0 82.1 0 144v224c0 61.9 50.1 112 112 112s112-50.1 112-112V144c0-61.9-50.1-112-112-112zm48 224H64V144c0-26.5 21.5-48 48-48s48 21.5 48 48v112zm139.7-29.7c-3.5-3.5-9.4-3.1-12.3.8-45.3 62.5-40.4 150.1 15.9 206.4 56.3 56.3 143.9 61.2 206.4 15.9 4-2.9 4.3-8.8.8-12.3L299.7 226.3zm229.8-19c-56.3-56.3-143.9-61.2-206.4-15.9-4 2.9-4.3 8.8-.8 12.3l210.8 210.8c3.5 3.5 9.4 3.1 12.3-.8 45.3-62.6 40.5-150.1-15.9-206.4z"></path></svg></span><div><h3><b>4</b>お薬</h3><p><strong>【処方がある方】</strong>イオン薬局をご希望の方は、<em>車内で薬剤師の説明を受けて受け取る</em>ことができます（現金払いのみ）。<small>※イオン薬局以外でお薬を受け取りたい方には、休日に対応している薬局をご案内します。</small></p></div></li>
