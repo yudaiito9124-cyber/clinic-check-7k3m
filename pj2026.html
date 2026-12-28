@@ -90,7 +90,7 @@ h3{font-size:22px;color:var(--o);margin:40px 0 10px}
 @media(max-width:760px){.res{grid-template-columns:minmax(0,1fr)}}
 
 /* 保険の確認。上に2種類の方法（.way2）、下で「用意できる／できない」に分かれる（.fork）。スマホでも横に2つ並べて分岐を見せる */
-#insurance h2{font-size:min(6.8vw,clamp(28px,4.4vw,40px))}#insurance text{font-family:inherit;font-weight:700;font-size:14px;fill:var(--b)}#insurance .credit{margin-top:12px}
+#insurance h2{font-size:min(6.8vw,clamp(28px,4.4vw,40px))}#insurance text{font-family:inherit;font-weight:700;font-size:14px;fill:var(--b)}.way2 .credit{margin:12px clamp(10px,2.4vw,22px) 0;line-height:1.6}
 .ins{--k:var(--o);--g:clamp(10px,3vw,32px);max-width:860px;margin:30px auto 0}.ins .ng{--k:var(--r)}
 .way2{border:3px solid var(--b2);border-radius:12px;overflow:hidden;padding-bottom:clamp(12px,2.4vw,22px)}
 .way2 h3{margin:0 0 clamp(12px,2.4vw,22px);padding:12px 14px;background:var(--b2);color:#fff;font-size:min(6vw,clamp(22px,2.8vw,27px));line-height:1.4;text-align:center}.way2 h3 strong{color:var(--y);font-size:1.15em}
@@ -261,6 +261,7 @@ footer .site{margin-top:20px;font-size:15px}
       <div class="m"><h4><b>1</b><span>資格確認書</span></h4><div class="pic"><svg viewBox="0 0 160 104" aria-hidden="true"><rect x="2" y="2" width="156" height="100" rx="9" fill="#ffefb0" stroke="#6b4226" stroke-width="3"/><text x="14" y="27" style="font-size:17px">資格確認書</text><path d="M14 44H104M14 58H92M14 72H104M14 86H80" stroke="#cfae62" stroke-width="6"/><rect x="118" y="62" width="26" height="26" fill="none" stroke="#a50021" stroke-width="3"/></svg></div></div>
       <p class="or">または</p>
       <div class="m"><h4><b>2</b><span><i>マイナンバーカードと</i><i>資格情報のお知らせの</i><i><strong>両方</strong></i></span></h4><div class="both"><figure><svg viewBox="0 0 160 104" aria-hidden="true"><use href="#myna"/></svg><figcaption><i>マイナンバー</i><i>カード</i></figcaption></figure><span class="plus" aria-label="と">＋</span><figure><svg viewBox="0 0 160 104" aria-hidden="true"><path d="M34 2H126V102H34Z" fill="#fff" stroke="#6b4226" stroke-width="3"/><text x="80" y="22" text-anchor="middle" style="font-size:9.4px">資格情報のお知らせ</text><path d="M44 36H116M44 48H104M44 60H116M44 72H98M44 84H110" stroke="#d9c7b0" stroke-width="5"/></svg><figcaption><i>資格情報の</i><i>お知らせ</i></figcaption></figure></div></div>
+      <p class="credit"><i>図は見本です。</i><i>実物の色や形は、</i><i>加入している健康保険によって</i><i>異なります。</i></p>
     </div>
     <div class="fork">
       <div><p><b>用意できる</b></p></div>
@@ -277,7 +278,6 @@ footer .site{margin-top:20px;font-size:15px}
         <div><dt><svg viewBox="0 0 48 34" aria-hidden="true"><rect x="2" y="2" width="44" height="30" rx="3" fill="#fff" stroke="currentColor" stroke-width="3.5"/><path d="M3 5L24 20L45 5" fill="none" stroke="currentColor" stroke-width="3.5"/></svg>診断書</dt><dd><strong><i>後日郵送</i><i>します</i></strong><small>希望する場合</small></dd></div></dl></article>
     </div>
   </div>
-  <p class="credit">図は見本です。実物の色や形は、加入している健康保険によって異なります。</p>
 </div></section>
 
 <section id="access" class="clinic-only"><div class="w">
