@@ -93,7 +93,8 @@ h3{font-size:22px;color:var(--o);margin:40px 0 10px}
 #insurance h2{font-size:min(6.8vw,clamp(28px,4.4vw,40px))}#insurance text{font-family:inherit;font-weight:700;font-size:14px;fill:var(--b)}.way2 .credit{margin:12px clamp(10px,2.4vw,22px) 0;line-height:1.6}
 .ins{--k:var(--o);--g:clamp(10px,3vw,32px);max-width:860px;margin:30px auto 0}.ins .ng{--k:var(--r)}
 .way2{border:3px solid var(--b2);border-radius:12px;overflow:hidden;padding-bottom:clamp(12px,2.4vw,22px)}
-.way2 h3{margin:0 0 clamp(12px,2.4vw,22px);padding:12px 14px;background:var(--b2);color:#fff;font-size:min(6vw,clamp(22px,2.8vw,27px));line-height:1.4;text-align:center}.way2 h3 strong{color:var(--y);font-size:1.15em}
+.hd{margin-bottom:clamp(12px,2.4vw,22px);padding:12px 14px;background:var(--b2);display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 24px}.hd a{color:#fff;border:2px solid #fff;border-radius:99px;padding:7px 18px;font-weight:700;font-size:16px;line-height:1.5;text-decoration:none}.hd a::after{content:"";display:inline-block;width:8px;height:8px;border:solid;border-width:0 3px 3px 0;transform:translateY(-3px) rotate(45deg);margin-left:10px}.hd a:hover{background:#fff;color:var(--b2)}
+.way2 h3{margin:0;color:#fff;font-size:min(6vw,clamp(22px,2.8vw,27px));line-height:1.4;text-align:center}.way2 h3 strong{color:var(--y);font-size:1.15em}
 .m{margin-inline:clamp(10px,2.4vw,22px);background:var(--c);border-radius:10px;padding:16px clamp(12px,2.4vw,24px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:12px 20px;align-items:center}
 .m h4{margin:0;display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:center;font-size:clamp(18px,2.4vw,21px);line-height:1.45}.m h4 b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--o);color:#fff;font-size:19px;line-height:1}.m h4 strong{color:var(--o);font-size:1.15em}
 .m svg{display:block;width:100%;max-width:150px;margin:0 auto}.or{text-align:center;font-weight:700;font-size:18px;color:var(--o);padding:6px 0}
@@ -270,7 +271,7 @@ footer .site{margin-top:20px;font-size:15px}
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="myna" viewBox="0 0 160 104"><rect x="2" y="2" width="156" height="100" rx="9" fill="#fff" stroke="#6b4226" stroke-width="3"/><path d="M14 18H70M14 31H58" stroke="#d9c7b0" stroke-width="6"/><rect x="14" y="44" width="42" height="48" fill="#fcf5da" stroke="#d9c7b0" stroke-width="2"/><circle cx="35" cy="61" r="9" fill="#6b4226"/><path d="M18 91C18 77 26 73 35 73S52 77 52 91Z" fill="#6b4226"/><rect x="120" y="36" width="24" height="19" rx="4" fill="#ffd84d" stroke="#a3560b" stroke-width="2"/><path d="M68 70H144M68 84H126" stroke="#d9c7b0" stroke-width="6"/><text x="148" y="24" text-anchor="end" fill="#3d2b1f" font-size="14" font-weight="700">個人番号</text></symbol></svg>
   <div class="ins">
     <div class="way2">
-      <h3><i>保険の確認方法は</i><i><strong>2種類</strong>あります</i></h3>
+      <div class="hd"><h3><i>保険の確認方法は</i><i><strong>2種類</strong>あります</i></h3><a href="#samples">書類の見本を見る</a></div>
       <div class="m"><h4><b>1</b><span>資格確認書</span></h4><div class="pic"><svg viewBox="0 0 160 104" aria-hidden="true"><rect x="2" y="2" width="156" height="100" rx="9" fill="#ffefb0" stroke="#6b4226" stroke-width="3"/><text x="14" y="27" style="font-size:17px">資格確認書</text><path d="M14 44H104M14 58H92M14 72H104M14 86H80" stroke="#cfae62" stroke-width="6"/><rect x="118" y="62" width="26" height="26" fill="none" stroke="#a50021" stroke-width="3"/></svg></div></div>
       <p class="or">または</p>
       <div class="m"><h4><b>2</b><span><i>マイナンバーカードと</i><i>資格情報のお知らせの</i><i><strong>両方</strong></i></span></h4><div class="both"><figure><svg viewBox="0 0 160 104" aria-hidden="true"><use href="#myna"/></svg><figcaption><i>マイナンバー</i><i>カード</i></figcaption></figure><span class="plus" aria-label="と">＋</span><figure><svg viewBox="0 0 160 104" aria-hidden="true"><path d="M34 2H126V102H34Z" fill="#fff" stroke="#6b4226" stroke-width="3"/><text x="80" y="22" text-anchor="middle" style="font-size:9.4px">資格情報のお知らせ</text><path d="M44 36H116M44 48H104M44 60H116M44 72H98M44 84H110" stroke="#d9c7b0" stroke-width="5"/></svg><figcaption><i>資格情報の</i><i>お知らせ</i></figcaption></figure></div></div>
@@ -291,7 +292,7 @@ footer .site{margin-top:20px;font-size:15px}
         <div><dt><svg viewBox="0 0 48 34" aria-hidden="true"><rect x="2" y="2" width="44" height="30" rx="3" fill="#fff" stroke="currentColor" stroke-width="3.5"/><path d="M3 5L24 20L45 5" fill="none" stroke="currentColor" stroke-width="3.5"/></svg>診断書</dt><dd><strong><i>後日郵送</i><i>します</i></strong><small>希望する場合</small></dd></div></dl></article>
     </div>
   </div>
-  <h3 class="sh">書類の見本</h3>
+  <h3 class="sh" id="samples">書類の見本</h3>
   <div class="smp">
     <article><h4><b>1</b>資格確認書</h4>
       <div class="ph">
